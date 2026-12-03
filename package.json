@@ -1,0 +1,27 @@
+{
+  "name": "nx-store",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "node server.js",
+    "local": "concurrently \"npm:api\" \"npm:dev\"",
+    "seed": "node seed.js",
+    "seed:reset": "node seed.js --reset",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mongoose": "^8.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.2.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "vite": "^5.4.11"
+  }
+}
